@@ -1,0 +1,9 @@
+Pimolu Carousel – bundled resources
+Copyright (c) Pimolu. Code: GPL-2.0-or-later.
+The following example photographs are distributed under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).
+
+assets/images/ceramics.webp | Barn Images | CC0 | https://stocksnap.io/photo/ceramics-pottery-SWDR6XR7YS
+assets/images/table.webp | WordPress Photo Directory | CC0 | https://wordpress.org/photos/photo/6064a19bf1/
+assets/images/flowers.webp | Kelly Ishmael | CC0 | https://stocksnap.io/photo/flower-bouquet-R89YIFWGP2
+assets/images/studio.webp | WDnet Studio | CC0 | https://stocksnap.io/photo/photography-camera-16EAAKO3SO
+assets/images/collaboration.webp | Helena Lopes | CC0 | https://stocksnap.io/photo/businessmeeting-people-AEENLCARXY

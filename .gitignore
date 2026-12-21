@@ -1,0 +1,15 @@
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local WordPress, build and package files
+wp-config.php
+.env
+.env.*
+node_modules/
+vendor/
+*.zip
+*.log

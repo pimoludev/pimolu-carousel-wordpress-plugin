@@ -1,0 +1,49 @@
+.mc-editor {
+    border: 1px solid #c8d0d8;
+    padding: 12px;
+    border-radius: 12px;
+}
+.mc-editor-label {
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 12px;
+    color: #475569;
+    letter-spacing: 0.015em;
+}
+.mc-editor .mc-editor-slides {
+    display: grid;
+    gap: 14px;
+}
+.mc-editor .mc-slide {
+    border: 1px dashed #c3cbd3;
+    padding: 16px;
+    max-width: 100%;
+}
+.mc-editor .block-list-appender {
+    position: relative;
+}
+
+.mc-editor-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+    padding: 6px 8px;
+    background: #f5f7f9;
+    border-radius: 6px;
+}
+.mc-editor-toolbar .mc-editor-label {
+    margin: 0;
+}
+.mc-editor-preview {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    background: transparent;
+}
+.mc-editor [hidden] {
+    display: none !important;
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "pimolu-carousel/slide",
+  "title": "Slide",
+  "category": "pimolu-carousel",
+  "icon": "format-image",
+  "parent": [
+    "pimolu-carousel/carousel",
+    "pimolu-carousel/thumbnail-carousel",
+    "pimolu-carousel/coverflow-carousel",
+    "pimolu-carousel/peek-carousel",
+    "pimolu-carousel/stack-carousel",
+    "pimolu-carousel/arc-carousel",
+    "pimolu-carousel/tilted-carousel",
+    "pimolu-carousel/multi-carousel"
+  ],
+  "textdomain": "pimolu-carousel",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "spacing": {
+      "padding": true
+    },
+    "reusable": false
+  },
+  "editorScript": "pimolu-carousel-editor",
+  "style": "pimolu-carousel-view"
+}

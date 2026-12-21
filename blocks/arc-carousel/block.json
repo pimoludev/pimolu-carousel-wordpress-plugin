@@ -1,0 +1,96 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "pimolu-carousel/arc-carousel",
+  "version": "1.0.0",
+  "title": "ArcCarousel",
+  "description": "Cards arranged in a shallow arc.",
+  "category": "pimolu-carousel",
+  "icon": "images-alt2",
+  "textdomain": "pimolu-carousel",
+  "attributes": {
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "interval": {
+      "type": "number",
+      "default": 5000
+    },
+    "loop": {
+      "type": "boolean",
+      "default": true
+    },
+    "arrows": {
+      "type": "boolean",
+      "default": true
+    },
+    "dots": {
+      "type": "boolean",
+      "default": true
+    },
+    "label": {
+      "type": "string",
+      "default": "Carousel"
+    },
+    "startIndex": {
+      "type": "number",
+      "default": 0
+    },
+    "desktopCount": {
+      "type": "number",
+      "default": 3
+    },
+    "tabletCount": {
+      "type": "number",
+      "default": 2
+    },
+    "mobileCount": {
+      "type": "number",
+      "default": 1
+    },
+    "gap": {
+      "type": "number",
+      "default": 18
+    },
+    "radius": {
+      "type": "number",
+      "default": 16
+    },
+    "peekWidth": {
+      "type": "number",
+      "default": 76
+    },
+    "tilt": {
+      "type": "number",
+      "default": 4
+    },
+    "continuous": {
+      "type": "boolean",
+      "default": false
+    },
+    "speed": {
+      "type": "number",
+      "default": 40
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true
+    }
+  },
+  "editorScript": "pimolu-carousel-editor",
+  "editorStyle": "pimolu-carousel-editor",
+  "style": "pimolu-carousel-view",
+  "viewScript": "pimolu-carousel-view"
+}
