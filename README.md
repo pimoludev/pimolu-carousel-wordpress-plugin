@@ -13,11 +13,13 @@ Eight responsive, accessible, customizable carousel blocks for the WordPress blo
 
 ## Features
 
-- Eight distinct carousel layouts and eight ready-to-customize showcase patterns.
-- Interactive editor preview with dedicated slide editing.
-- Navigation arrows, pagination, autoplay, loop, touch and keyboard controls.
-- Responsive layouts, card styling, reduced-motion support and editable native inner blocks.
-- Complete human-readable PHP, CSS, JavaScript and block metadata; no build step or runtime external service.
+| Feature | Included |
+| --- | --- |
+| Eight layouts | Eight distinct carousel styles and matching showcase patterns. |
+| Block editing | Interactive editor preview with dedicated slide editing and native inner blocks. |
+| Navigation | Arrows, pagination, autoplay, loop, touch and keyboard controls. |
+| Responsive design | Adaptive layouts, customizable card styles and reduced motion support. |
+| Complete source | Human readable PHP, CSS, JavaScript and block metadata with no build step or external runtime service. |
 
 ## Requirements
 
@@ -27,7 +29,7 @@ Eight responsive, accessible, customizable carousel blocks for the WordPress blo
 | PHP | 7.4 |
 | Editor | WordPress block editor / Gutenberg |
 
-Current source version: **1.0.0**.
+Current source version **1.0.0**.
 
 ## Installation
 
@@ -94,6 +96,12 @@ git clone https://github.com/pimoludev/pimolu-carousel-wordpress-plugin.git pimo
 ```
 
 Activate Pimolu Carousel from the WordPress Plugins screen. Use the ZIP from GitHub Releases for a normal installation; its root folder is already named `pimolu-carousel`.
+
+For an existing Git installation, run the following command from the project directory to retrieve the latest source changes:
+
+```bash
+git pull --ff-only
+```
 
 The project contains the complete editable source. Run PHP lint on changed PHP files, check JavaScript syntax, and validate the changes in an actual WordPress installation. Test the editor and responsive frontend before submitting a pull request.
 
